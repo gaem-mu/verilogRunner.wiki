@@ -1,0 +1,1 @@
+The VGA controller we used came from a different project that is called "snake-game-FPGA-verilog"( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog ). This helped with understanding what happens with using the VGA controller for our project. 
