@@ -1,0 +1,1 @@
+We decided to use different modules for each piece of the game. We found it easier to change each piece individually, rather than in a single block of code. Also, keeping them separate made it easier to understand what is happening as the game is played. NOTE: all of the files have to be in the same folder in order for the game to work.
